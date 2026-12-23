@@ -1,0 +1,11 @@
+{
+  "name": "almas-industrial-accounting-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Persian industrial accounting demo — Almas",
+  "scripts": {
+    "start": "python -m http.server 4173 --bind 127.0.0.1",
+    "test": "node --input-type=module -e \"import('./tests/domain.test.mjs').then(suite => console.log(suite.runTests()))\""
+  }
+}
